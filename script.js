@@ -1,7 +1,6 @@
 const taskInput = document.getElementById("taskInput");
 const taskList = document.getElementById("taskList");
 
-// Load tasks when page loads
 window.onload = loadTasks;
 
 function addTask() {
@@ -68,7 +67,6 @@ function updateTasks() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 }
 
-// 🔹 Filter tasks
 function filterTasks(type) {
   const tasks = document.querySelectorAll("#taskList li");
 
@@ -87,7 +85,6 @@ function filterTasks(type) {
   });
 }
 
-// 🔹 Clear all completed tasks
 function clearCompleted() {
   document.querySelectorAll("#taskList li.completed").forEach(li => li.remove());
   updateTasks();
